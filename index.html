@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Who Carries the Flame?</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="kicker">Flame Distance Registry</p>
+      <h1>Who Carries the Flame?</h1>
+      <p class="subtitle">Comparative distance measurements across observed flame carriers</p>
+    </div>
+  </header>
+
+  <main>
+    <nav class="view-tabs" id="view-tabs" aria-label="Data views"></nav>
+    <section class="view-panel" id="view-panel" role="tabpanel"></section>
+  </main>
+
+  <section class="calculator" id="calculator" aria-labelledby="calc-heading">
+    <div class="calculator-inner">
+      <p class="kicker">Appendix B · Computational Module</p>
+      <h2 id="calc-heading">Flame Distance Calculator</h2>
+      <p class="calc-lead">Derive your personal FDI (Flame Distance Index) from gospel engagement frequency via the standardized Kerr–Flame field equations.</p>
+
+      <div class="formula-block" aria-label="Primary formula">
+        <p class="formula-label">Definition · FDI (Flame Distance Index)</p>
+        <div class="formula">
+          <span class="formula-math">𝒟<sub>F</sub>(n) =</span>
+          <span class="formula-math">
+            <span class="frac"><span class="frac-num">Λ<sub>F</sub> · μ<sub>g</sub></span><span class="frac-den">4π G<sub>eff</sub></span></span>
+            · n<sup>φ</sup> · sinh(√πn) · (1 − e<sup>−n/τ<sub>κ</sub></sup>)
+            · <span class="integral">∬</span><sub>Σ</sub> ψ(g) dA · R<sub>s</sub>(n)
+          </span>
+        </div>
+      </div>
+
+      <form class="calc-form" id="calc-form">
+        <label class="calc-label" for="gospel-fights">Gospel engagements fought (n)</label>
+        <div class="calc-input-row">
+          <input type="number" id="gospel-fights" name="gospel-fights" min="0" step="1" value="0" inputmode="numeric">
+          <button type="submit" class="calc-submit">Compute 𝒟<sub>F</sub></button>
+        </div>
+      </form>
+
+      <div class="calc-output" id="calc-output" aria-live="polite">
+        <p class="output-label">Flame-carrying distance</p>
+        <p class="output-value"><span id="output-km">0</span> <span class="output-unit">km</span></p>
+        <p class="output-rank" id="output-rank"></p>
+      </div>
+
+      <div class="calc-steps" id="calc-steps"></div>
+
+      <article class="calc-explainer">
+        <h3>Theoretical basis</h3>
+        <p>
+          Flame-carrying distance is not a scalar quantity in flat spacetime. It emerges as the proper length
+          of a null geodesic traced by the gospel propagation vector field <em>ψ(g)</em> across a
+          2-surface Σ embedded in the flame manifold ℳ<sub>F</sub>. Under the FDI (Flame Distance Index) convention, each gospel
+          engagement contributes a quantized action increment to the Kerr–Flame metric, perturbing the
+          angular momentum per unit gospel <em>J/M<sub>g</sub></em> and thereby extending the worldline
+          over which the subject remains thermodynamically coupled to the flame.
+        </p>
+        <p>
+          The coupling constant Λ<sub>F</sub> (flame cosmological term) mediates interaction between the
+          gospel field and the Ricci curvature of the engagement horizon. The effective gravitational constant
+          G<sub>eff</sub> is renormalized at the registry scale to account for meme viscosity in the
+          social medium. The hyperbolic sine term sinh(√πn) captures exponential flame bifurcation above
+          critical gospel density; the transient (1 − e<sup>−n/τ<sub>κ</sub></sup>) models κ-algebraic
+          relaxation toward asymptotic carry capacity, where τ<sub>κ</sub> = e² is the Kirk equilibrium time.
+        </p>
+        <p>
+          The Schwarzschild radius analogue R<sub>s</sub>(n) = √n · φ scales the flame event horizon with
+          golden-ratio corrections, reflecting empirically observed clustering in the WCTF cohort. The
+          surface integral ∬<sub>Σ</sub> ψ(g) dA is evaluated in closed form as n·ln(n+e)/σ<sub>g</sub>,
+          where σ<sub>g</sub> is the gospel variance parameter. Subjects with n = 0 decouple entirely and
+          register at the null reference (0 km), consistent with baseline observational data.
+        </p>
+        <p class="calc-note">
+          Constants: φ = (1+√5)/2, Λ<sub>F</sub> = 1.602×10<sup>5</sup>, μ<sub>g</sub> = 1,
+          G<sub>eff</sub> = 6.674×10<sup>−2</sup>, τ<sub>κ</sub> = 7.389, σ<sub>g</sub> = φ<sup>−1</sup>.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>not peer reviewed</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="calculator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
